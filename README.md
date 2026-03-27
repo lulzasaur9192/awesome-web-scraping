@@ -35,3 +35,5 @@ See [Contributing](https://github.com/lorien/web-scraping/blob/master/CONTRIBUTI
 ## Credits
 
 The list is based initially on some data from these sources [awesome-python](https://github.com/vinta/awesome-python), [awesome-php](https://github.com/ziadoz/awesome-php), [awesome-ruby](https://github.com/markets/awesome-ruby), [ruby-nlp](https://github.com/diasks2/ruby-nlp), [awesome-javascript](https://github.com/sorrycc/awesome-javascript)
+
+- [Marketplace Price Tracker](https://rapidapi.com/lulzasaur9192/api/marketplace-price-api) - Price monitoring for eBay, Amazon, Etsy, 10+ marketplaces with webhooks
